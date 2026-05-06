@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "R4H7S8J91vpKVzwGITPji8IjJWGieQHtmpkoe2Euk9G0tAXgJW9UJHX85VPS4NVtoxU67c+zHAF5tMnfb4fhdw==",
+  "success": true,
+  "projectFilePath": "C:\\Projects\\RabbitProducerSample\\RabbitMQ.Consumer\\RabbitMQ.Consumer.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Aadhya\\.nuget\\packages\\rabbitmq.client\\7.2.1\\rabbitmq.client.7.2.1.nupkg.sha512",
+    "C:\\Users\\Aadhya\\.nuget\\packages\\system.io.pipelines\\8.0.0\\system.io.pipelines.8.0.0.nupkg.sha512",
+    "C:\\Users\\Aadhya\\.nuget\\packages\\system.threading.ratelimiting\\8.0.0\\system.threading.ratelimiting.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
